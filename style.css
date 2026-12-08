@@ -1,0 +1,409 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #100d0e;
+    color: #eeeeee;
+}
+
+:root {
+    --burgundy: #650d22;
+    --dark: #100d0e;
+    --gold: #c9a45c;
+    --light: #f5f0e8;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.section-title span,
+.hero h1 span {
+    color: var(--gold);
+}
+
+.subtitle {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(16, 13, 14, 0.96);
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+}
+
+.navbar-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.navbar-brand span,
+.footer-logo span {
+    color: var(--gold);
+}
+
+.nav-link {
+    color: white !important;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--gold) !important;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #160f0d;
+    border: 1px solid var(--gold);
+    padding: 12px 25px;
+    font-weight: 600;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.btn-gold:hover {
+    background: transparent;
+    color: var(--gold);
+    border-color: var(--gold);
+}
+
+/* Hero */
+.hero {
+    background:
+        linear-gradient(90deg, rgba(25, 7, 13, 0.97), rgba(55, 8, 24, 0.82)),
+        url('https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=1600') center/cover;
+    padding-top: 70px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 75px;
+    font-weight: 700;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    max-width: 500px;
+    line-height: 1.9;
+    color: #d0c9c9;
+    margin-bottom: 30px;
+}
+
+.hero-watch {
+    width: 85%;
+    max-height: 520px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* About */
+.about-section {
+    background: #171112;
+}
+
+.about-section p:not(.subtitle) {
+    color: #c5bebe;
+    line-height: 1.9;
+}
+
+.about-img {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    border: 8px solid #302126;
+}
+
+/* Products */
+.products-section {
+    background: #100d0e;
+}
+
+.products-section > .container > .text-center > p:not(.subtitle) {
+    color: #bdb4b4;
+}
+
+.product-card {
+    background: #21181b;
+    overflow: hidden;
+    transition: 0.4s;
+    height: 100%;
+    border-bottom: 2px solid transparent;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+}
+
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 25px 20px;
+}
+
+.product-info h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    color: var(--gold);
+}
+
+.product-info p {
+    color: #bcb2b2;
+    font-size: 13px;
+}
+
+.product-info span {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: white;
+}
+
+/* Services */
+.services-section {
+    background: #4c0b1c;
+}
+
+.services-section .section-title span {
+    color: var(--gold);
+}
+
+.service-card {
+    background: #1c1115;
+    padding: 40px 25px;
+    text-align: center;
+    height: 100%;
+    border: 1px solid rgba(201, 164, 92, 0.2);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+}
+
+.service-icon {
+    color: var(--gold);
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.service-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #c4b9bc;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* Why Choose Us */
+.why-section {
+    background: #171112;
+}
+
+.why-section p {
+    color: #c5bebe;
+    line-height: 1.8;
+}
+
+.feature {
+    margin-top: 25px;
+}
+
+.feature h5 {
+    color: var(--gold);
+    font-size: 17px;
+}
+
+.feature p {
+    margin-left: 23px;
+    font-size: 14px;
+}
+
+.why-img {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+}
+
+/* Contact */
+.contact-section {
+    background: #100d0e;
+}
+
+.contact-section .text-center p:not(.subtitle) {
+    color: #bdb4b4;
+}
+
+.contact-form {
+    background: #21181b;
+    padding: 40px;
+    border: 1px solid rgba(201, 164, 92, 0.25);
+}
+
+.form-control {
+    background: #120e10;
+    border: 1px solid #49343a;
+    color: white;
+    padding: 14px;
+    border-radius: 2px;
+}
+
+.form-control:focus {
+    background: #120e10;
+    color: white;
+    border-color: var(--gold);
+    box-shadow: none;
+}
+
+.form-control::placeholder {
+    color: #aaa0a3;
+}
+
+#formMessage {
+    color: var(--gold);
+}
+
+/* Footer */
+.footer {
+    background: #080607;
+    padding: 65px 0 20px;
+    border-top: 2px solid var(--burgundy);
+}
+
+.footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.footer p {
+    color: #aaa0a3;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer h5 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.footer a {
+    display: block;
+    color: #aaa0a3;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: var(--gold);
+    padding-left: 5px;
+}
+
+.footer hr {
+    border-color: #49343a;
+    margin-top: 40px;
+}
+
+.copyright {
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .hero-watch {
+        width: 75%;
+        margin: 40px 0;
+    }
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .navbar-collapse {
+        padding: 20px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero .btn {
+        margin: 5px !important;
+    }
+
+    .hero-watch {
+        width: 100%;
+    }
+
+    .section-title {
+        font-size: 37px;
+    }
+
+    .about-img,
+    .why-img {
+        height: 320px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .product-card img {
+        height: 250px;
+    }
+}
